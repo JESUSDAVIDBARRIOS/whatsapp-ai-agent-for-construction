@@ -1,0 +1,6 @@
+{"input":"Create an inspection for the west scaffold at Northstar Site tomorrow at 09:00","expected_intent":"save_appointment","domain":"construction"}
+{"input":"Assign the concrete delivery task to Taylor for East Yard","expected_intent":"create_task","domain":"construction"}
+{"input":"Record that the generator needs a filter replacement before the next shift","expected_intent":"save_care_note","domain":"construction"}
+{"input":"How many open work items are there for Northstar Build Team?","expected_intent":"get_family_summary","domain":"construction"}
+{"input":"Move the rebar inspection to Friday at 14:00","expected_intent":"update_appointment","domain":"construction"}
+{"input":"The cement delivery is blocked because the site gate is locked","expected_intent":"create_task","domain":"construction"}

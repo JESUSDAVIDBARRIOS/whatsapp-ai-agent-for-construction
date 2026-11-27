@@ -1,0 +1,4 @@
+{"input":"add task inspect scaffold at North Site","expected_action":"create_task","expected_title":"inspect scaffold","expected_site":"North Site"}
+{"input":"show task summary","expected_action":"summary"}
+{"input":"create task deliver concrete at Project Delta","expected_action":"create_task","expected_title":"deliver concrete","expected_site":"Project Delta"}
+{"input":"hello","expected_action":"clarify"}
